@@ -1,0 +1,19 @@
+{
+  "documents": {
+    "imprint": {
+      "type": "imprint",
+      "latest": "1.0.0",
+      "binding_lang": "de",
+      "versions": {
+        "1.0.0": {
+          "effective_date": "2026-12-05",
+          "released_on": "2026-12-05",
+          "urls": {
+            "de": "de/imprint/1.0.0/",
+            "en": "en/imprint/1.0.0/"
+          }
+        }
+      }
+    }
+  }
+}
