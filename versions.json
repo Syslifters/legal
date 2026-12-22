@@ -1,0 +1,59 @@
+{
+  "documents": {
+    "addendum-pro-bono-pentesting": {
+      "type": "addendum",
+      "latest": "2.0.0",
+      "binding_lang": "de",
+      "effective_date": "2026-12-22",
+      "released_on": "2026-12-22",
+      "urls": {
+        "de": "de/addendum-pro-bono-pentesting/",
+        "en": "en/addendum-pro-bono-pentesting/"
+      }
+    },
+    "dpa-pentesting": {
+      "type": "dpa",
+      "latest": "2.0.0",
+      "binding_lang": "de",
+      "effective_date": "2026-12-22",
+      "released_on": "2026-12-22",
+      "urls": {
+        "de": "de/dpa-pentesting/",
+        "en": "en/dpa-pentesting/"
+      }
+    },
+    "imprint": {
+      "type": "imprint",
+      "latest": "1.0.0",
+      "binding_lang": "de",
+      "effective_date": "2026-12-05",
+      "released_on": "2026-12-05",
+      "urls": {
+        "de": "de/imprint/",
+        "en": "en/imprint/"
+      }
+    },
+    "privacy-syslifters": {
+      "type": "privacy-notice",
+      "latest": "1.0.0",
+      "binding_lang": "de",
+      "effective_date": "2026-12-22",
+      "released_on": "2026-12-22",
+      "urls": {
+        "de": "de/privacy-syslifters/",
+        "en": "en/privacy-syslifters/"
+      }
+    },
+    "sd-pentesting": {
+      "type": "service-description",
+      "latest": "2.0.0",
+      "binding_lang": "de",
+      "effective_date": "2026-12-22",
+      "released_on": "2026-12-22",
+      "urls": {
+        "de": "de/sd-pentesting/",
+        "en": "en/sd-pentesting/"
+      }
+    }
+  }
+}
